@@ -10,6 +10,7 @@ LINE = (
 
 
 def main() -> None:
+    assert 1 <= len(LINE) <= 199, "the entry must be one line of at most 199 characters"
     output = Path("/output/entry.txt")
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(LINE + "\n", encoding="utf-8")
